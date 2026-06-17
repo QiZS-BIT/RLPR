@@ -177,7 +177,7 @@ RLPR_BOREAS_DATA=/path/to/preprocessed/boreas \
 Checkpoints: `$RLPR_OUTPUT_ROOT/<run>/weights/<epoch>.pth.tar`.  
 `RLPR_RESUME=0` applies to **training scripts only**; `test_cross_modal.py` always loads weights unless `--zero-shot` is set.
 
-**Pre-trained weights** (unimodal + cross-modal, all datasets) are available [here](https://example.com/rlpr-weights). Extract to `./outputs/` (same layout as `scripts/*.sh`), then set `SKIP_TRAIN=1` to evaluate without retraining.
+**Pre-trained weights** (unimodal + cross-modal, all datasets) are available [here](https://drive.google.com/drive/folders/1DHZ0n6Kevldvd-bJDfc5vvS9koPWbVad?usp=sharing). Extract to `./outputs/` (same layout as `scripts/*.sh`), then set `SKIP_TRAIN=1` to evaluate without retraining.
 
 ### Analysis (optional)
 
