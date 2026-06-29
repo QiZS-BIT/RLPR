@@ -4,7 +4,7 @@
 
 <sup>1</sup> Beijing Institute of Technology <sup>2</sup> Shanghai Jiao Tong University
 
-<!-- [[arxiv]](https://arxiv.org/pdf/2512.18279) -->
+[[arxiv]](https://arxiv.org/pdf/2512.18279) [[IEEE Xplore]](https://ieeexplore.ieee.org/abstract/document/11578324)
 
 ![image](https://github.com/QiZS-BIT/RLPR/blob/main/assets/intro.png)
 
